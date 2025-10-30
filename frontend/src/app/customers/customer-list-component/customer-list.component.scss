@@ -1,0 +1,15 @@
+* {
+  margin: 0 auto;
+  width: 70%;
+  text-align: center;
+  font-size: 24px;
+
+  & a {
+    color: #fb8817;
+
+    &:hover {
+      color: #c12127;
+    }
+  }
+
+}

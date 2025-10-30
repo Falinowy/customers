@@ -1,0 +1,6 @@
+<ng-container *ngFor="let customer of customers">
+  <div class="customer">
+    <p>{{customer.firstName}} {{customer.lastName}} - <a href="mailto:{{customer.email}}">{{customer.email}}</a></p>
+    <button (click)="deleteCustomer(customer)">Delete</button>
+  </div>
+</ng-container>
